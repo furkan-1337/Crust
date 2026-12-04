@@ -1,0 +1,6 @@
+/target/
+/.codegraph/
+/examples/
+/tests/
+DESIGN.md
+ROADMAP.md
